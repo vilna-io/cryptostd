@@ -1,0 +1,45 @@
+version: 2
+updates:
+  # Daily, because this is where a release of the shared workflows arrives:
+  # every consumer pins an exact tag, and this entry is the only thing that
+  # offers the next one. Weekly meant learning about one up to seven days
+  # late, for no saving — Dependabot opens a pull request only when something
+  # moved, so a daily check that finds nothing costs nothing.
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: daily
+    groups:
+      # Apart from the rest: a change to the shared workflows reads nothing
+      # like a third-party action bump, and one pull request carrying both
+      # means reading both at once.
+      vilna:
+        patterns:
+          - "vilna-io/*"
+      actions:
+        patterns:
+          - "*"
+        exclude-patterns:
+          - "vilna-io/*"
+
+  # One entry for all modules, not one per directory. They share
+  # dependencies (testify everywhere, btcd in three of them), so a bump
+  # arrived as several pull requests saying the same thing, and reviewing the
+  # last taught nothing the first had not. `directories` collapses them into
+  # one, which is also the only form in which the modules can be seen to
+  # agree on a version.
+  - package-ecosystem: gomod
+    directories:
+      - /bip
+      - /bitcoin
+      - /caip
+      - /evm
+      - /solana
+      - /tron
+    schedule:
+      interval: weekly
+      day: monday
+    groups:
+      go-deps:
+        patterns:
+          - "*"

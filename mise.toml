@@ -1,0 +1,20 @@
+min_version = "2026.10.7"
+monorepo_root = true
+
+[monorepo]
+config_roots = ["*"]
+lockfile = true
+
+[tools]
+go = "1.27.4"
+golangci-lint = "2.15.0"
+"go:golang.org/x/vuln/cmd/govulncheck" = "1.10.0"
+
+[settings]
+lockfile = true
+locked = true
+lockfile_platforms = ["linux-arm64", "linux-arm64-musl", "linux-x64", "linux-x64-musl", "macos-arm64", "macos-x64", "windows-x64"]
+
+[env]
+GOWORK = "off"
+GOFLAGS = "-mod=readonly"

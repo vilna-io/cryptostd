@@ -1,0 +1,20 @@
+[test]
+description = "Run tests with race detection and coverage"
+env = { CGO_ENABLED = "1" }
+run = "go test -count=1 -race -cover ./..."
+
+[lint]
+run = "golangci-lint run ./..."
+
+["lint:fix"]
+run = "golangci-lint run --fix ./..."
+
+[fmt]
+run = "golangci-lint fmt"
+
+[vuln]
+run = "govulncheck ./..."
+
+[check]
+description = "Run lint, tests and vulnerability checks"
+depends = ["lint", "test", "vuln"]
