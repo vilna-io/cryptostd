@@ -6,7 +6,7 @@ config_roots = ["*"]
 lockfile = true
 
 [tools]
-go = "1.27.4"
+go = "1.27.5"
 golangci-lint = "2.15.0"
 "go:golang.org/x/vuln/cmd/govulncheck" = "1.10.0"
 
