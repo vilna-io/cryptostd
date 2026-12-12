@@ -15,6 +15,10 @@ run = "golangci-lint fmt"
 [vuln]
 run = "govulncheck ./..."
 
+["lint:configs"]
+description = "The linter configuration passes golangci-lint's own schema check"
+run = "golangci-lint config verify -c ../.golangci.yaml"
+
 [check]
 description = "Run lint, tests and vulnerability checks"
-depends = ["lint", "test", "vuln"]
+depends = ["lint", "lint:configs", "test", "vuln"]
