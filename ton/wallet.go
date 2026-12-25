@@ -50,6 +50,10 @@ type codeCell struct {
 // hexPubKey (64 hex characters, with or without "0x"), with the given
 // subwallet number. Subwallet 0 is the address wallet applications show.
 //
+// It returns ErrInvalidPublicKey for a key that is not 32 bytes of hex,
+// ErrInvalidWallet for an unknown version or a subwallet above MaxSubwallet,
+// and ErrInvalidAddress for an unknown network.
+//
 // The key is checked for length only: the contract stores any 256 bits, and
 // bits that are not a valid Ed25519 point simply cannot sign for the wallet.
 func FromPublicKey(net Network, version WalletVersion, subwallet uint32, hexPubKey string) (Address, error) {

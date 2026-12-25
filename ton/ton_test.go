@@ -217,7 +217,7 @@ func TestUnsafeParse(t *testing.T) {
 		require.Equal(t, want, ton.UnsafeParse(row.URL), row.URL)
 	}
 
-	require.Panics(t, func() { ton.UnsafeParse(mainnetURL[:47]) })
+	require.PanicsWithValue(t, ton.ErrInvalidAddress, func() { ton.UnsafeParse(mainnetURL[:47]) })
 }
 
 func TestAddress_isComparable(t *testing.T) {
@@ -235,4 +235,18 @@ func TestAddress_isComparable(t *testing.T) {
 	require.Len(t, set, 1)
 	set[testnet] = struct{}{}
 	require.Len(t, set, 2)
+}
+
+// The zero value is a real account, not an "unset" marker: it spells and
+// parses as the Mainnet address 0:00…00.
+func TestAddress_zeroValueIsTheMainnetZeroAccount(t *testing.T) {
+	t.Parallel()
+
+	const zero = "UQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAJKZ"
+
+	require.Equal(t, zero, ton.Address{}.String())
+
+	parsed, err := ton.Parse(zero)
+	require.NoError(t, err)
+	require.Equal(t, ton.Address{}, parsed)
 }

@@ -31,7 +31,10 @@ const (
 
 // Address is a standard TON address: a network, a workchain (0 or -1) and a
 // 32-byte account id. Addresses are comparable with ==; the bounceable flag of
-// a spelling is not part of the address. The zero value is not a valid address.
+// a spelling is not part of the address.
+//
+// The zero value is the Mainnet account 0:00…00, a real address, so it cannot
+// stand for "no address": keep a pointer or a separate flag for that.
 type Address struct {
 	net       Network
 	workchain int8
@@ -72,15 +75,12 @@ func Parse(s string) (Address, error) {
 }
 
 // UnsafeParse decodes a user-friendly address without checking its checksum,
-// tag or workchain. It is meant for values already validated. It panics if s
-// does not decode to 36 bytes.
+// tag or workchain. It is meant for values already validated. It panics with
+// ErrInvalidAddress if s does not decode to 36 bytes.
 func UnsafeParse(s string) Address {
 	b, err := decodeFriendly(s)
-	if err != nil {
-		panic(err)
-	}
-	if len(b) != friendlyLen {
-		panic("ton: friendly address must decode to 36 bytes")
+	if err != nil || len(b) != friendlyLen {
+		panic(ErrInvalidAddress)
 	}
 
 	return UnsafeFromBytes(networkOf(b[0]), int8(b[1]), b[2:34])

@@ -10,7 +10,8 @@ Import: `github.com/vilna-io/cryptostd/ton`.
 
 - `type Network uint8` with `Mainnet` and `Testnet`
 - `type Address struct` (network, workchain, 32-byte account id); comparable
-  with `==`, the zero value is not a valid address
+  with `==`; the zero value is the mainnet account `0:00…00`, so it cannot mean
+  "no address"
 - `Parse(s string) (Address, error)` accepts a user-friendly spelling in either
   base64 alphabet, bounceable or not; the network comes from its testnet flag
 - `ParseRaw(net Network, s string) (Address, error)` accepts
