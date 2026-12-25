@@ -99,6 +99,10 @@ func TestParse_refuses(t *testing.T) {
 		"raw form":              "0:" + rawAccount,
 		"unknown tag":           friendly(0x00, 0x00),
 		"unsupported workchain": friendly(0x51, 0x01),
+		// base64 decoders skip line breaks, so 48 characters can hold fewer than 36 bytes.
+		"line break at the end":        mainnetURL[:47] + "\n",
+		"line break at the start":      "\n" + mainnetURL[1:],
+		"line breaks for the checksum": mainnetURL[:44] + "\r\n\r\n",
 	}
 
 	for name, s := range testCases {

@@ -47,8 +47,9 @@ func Parse(s string) (Address, error) {
 		return Address{}, ErrInvalidAddress
 	}
 
+	// The base64 decoders skip line breaks, so 48 characters do not guarantee 36 bytes.
 	b, err := decodeFriendly(s)
-	if err != nil {
+	if err != nil || len(b) != friendlyLen {
 		return Address{}, ErrInvalidAddress
 	}
 
