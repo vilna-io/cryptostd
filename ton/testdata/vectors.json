@@ -11,5 +11,16 @@
     {"raw": "0:fbf9bfbfbefbefbfbefbefbfbefbefbfbefbefbfbefbefbfbefbefbfbefbefbf", "network": "mainnet", "bounceable": false, "url": "UQD7-b-_vvvvv77777-----_vvvvv77777-----_vvvvv86I", "std": "UQD7+b+/vvvvv77777+++++/vvvvv77777+++++/vvvvv86I"},
     {"raw": "0:fbf9bfbfbefbefbfbefbefbfbefbefbfbefbefbfbefbefbfbefbefbfbefbefbf", "network": "testnet", "bounceable": true, "url": "kQD7-b-_vvvvv77777-----_vvvvv77777-----_vvvvvyjH", "std": "kQD7+b+/vvvvv77777+++++/vvvvv77777+++++/vvvvvyjH"}
   ],
-  "wallets": []
+  "wallets": [
+    {"public_key": "79b5562e8fe654f94078b112e8a98ba7901f853ae695bed7e0e3910bad049664", "version": "v4r2", "network": "mainnet", "subwallet": 0, "raw": "0:e71f2b5f35e5cd52f7dd471e359e5b15a93fc3b88fd6bc5cccacd9d5afb9fc85", "canonical": "UQDnHytfNeXNUvfdRx41nlsVqT_DuI_WvFzMrNnVr7n8hT3L"},
+    {"public_key": "79b5562e8fe654f94078b112e8a98ba7901f853ae695bed7e0e3910bad049664", "version": "v4r2", "network": "testnet", "subwallet": 0, "raw": "0:e71f2b5f35e5cd52f7dd471e359e5b15a93fc3b88fd6bc5cccacd9d5afb9fc85", "canonical": "0QDnHytfNeXNUvfdRx41nlsVqT_DuI_WvFzMrNnVr7n8hYZB"},
+    {"public_key": "79b5562e8fe654f94078b112e8a98ba7901f853ae695bed7e0e3910bad049664", "version": "v4r2", "network": "mainnet", "subwallet": 1, "raw": "0:60aa70f8f7bc5696b6761878f6f98886a9a30abf25b97aa3dedd47a76fea2b07", "canonical": "UQBgqnD497xWlrZ2GHj2-YiGqaMKvyW5eqPe3Uenb-orB1-J"},
+    {"public_key": "79b5562e8fe654f94078b112e8a98ba7901f853ae695bed7e0e3910bad049664", "version": "v4r2", "network": "mainnet", "subwallet": 77, "raw": "0:a24aa6f89a530955aac0b0c313bd2671c07c32bf30898d88b3be250160d4693a", "canonical": "UQCiSqb4mlMJVarAsMMTvSZxwHwyvzCJjYizviUBYNRpOgvL"},
+    {"public_key": "79b5562e8fe654f94078b112e8a98ba7901f853ae695bed7e0e3910bad049664", "version": "v5r1", "network": "mainnet", "subwallet": 0, "raw": "0:2bfb4096c377e5289c06fa4a388baed95421c97600ea11a60a608a14215485b5", "canonical": "UQAr-0CWw3flKJwG-ko4i67ZVCHJdgDqEaYKYIoUIVSFtYhX"},
+    {"public_key": "79b5562e8fe654f94078b112e8a98ba7901f853ae695bed7e0e3910bad049664", "version": "v5r1", "network": "testnet", "subwallet": 0, "raw": "0:ae30aa428f941b7d2c62560372d3ee978a12e3a087cf2246bde1618aaba16b8d", "canonical": "0QCuMKpCj5QbfSxiVgNy0-6XihLjoIfPIka94WGKq6FrjYAX"},
+    {"public_key": "79b5562e8fe654f94078b112e8a98ba7901f853ae695bed7e0e3910bad049664", "version": "v5r1", "network": "mainnet", "subwallet": 1, "raw": "0:3dc43b554e9f92a27366f2ac60e6b3289979da3839693371d2a557ceee5c592c", "canonical": "UQA9xDtVTp-SonNm8qxg5rMomXnaODlpM3HSpVfO7lxZLHgb"},
+    {"public_key": "79b5562e8fe654f94078b112e8a98ba7901f853ae695bed7e0e3910bad049664", "version": "v5r1", "network": "testnet", "subwallet": 1, "raw": "0:bbc816e478c12eff59d6dc67401d823c9ab51c4000ed71a591834b88e6eadc05", "canonical": "0QC7yBbkeMEu_1nW3GdAHYI8mrUcQADtcaWRg0uI5urcBcSV"},
+    {"public_key": "79b5562e8fe654f94078b112e8a98ba7901f853ae695bed7e0e3910bad049664", "version": "v5r1", "network": "mainnet", "subwallet": 77, "raw": "0:d71d7840ea73e441dc8dd0664835b5ecca9f4537820959e6f6b1614e95aeb7cb", "canonical": "UQDXHXhA6nPkQdyN0GZINbXsyp9FN4IJWeb2sWFOla63y9D9"},
+    {"public_key": "79b5562e8fe654f94078b112e8a98ba7901f853ae695bed7e0e3910bad049664", "version": "v5r1", "network": "testnet", "subwallet": 77, "raw": "0:ba5f757888e01703626343311f945e8deb56d2060bc68a2dcfdebf0d9726f045", "canonical": "0QC6X3V4iOAXA2JjQzEflF6N61bSBgvGii3P3r8NlybwRaHm"}
+  ]
 }
