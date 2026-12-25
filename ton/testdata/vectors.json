@@ -1,0 +1,15 @@
+{
+  "addresses": [
+    {"raw": "0:b113a994b5024a16719f69139328eb759596c38a25f59028b146fecdc3621dfe", "network": "mainnet", "bounceable": false, "url": "UQCxE6mUtQJKFnGfaROTKOt1lZbDiiX1kCixRv7Nw2Id_p0p", "std": "UQCxE6mUtQJKFnGfaROTKOt1lZbDiiX1kCixRv7Nw2Id/p0p"},
+    {"raw": "0:b113a994b5024a16719f69139328eb759596c38a25f59028b146fecdc3621dfe", "network": "mainnet", "bounceable": true, "url": "EQCxE6mUtQJKFnGfaROTKOt1lZbDiiX1kCixRv7Nw2Id_sDs", "std": "EQCxE6mUtQJKFnGfaROTKOt1lZbDiiX1kCixRv7Nw2Id/sDs"},
+    {"raw": "0:b113a994b5024a16719f69139328eb759596c38a25f59028b146fecdc3621dfe", "network": "testnet", "bounceable": false, "url": "0QCxE6mUtQJKFnGfaROTKOt1lZbDiiX1kCixRv7Nw2Id_iaj", "std": "0QCxE6mUtQJKFnGfaROTKOt1lZbDiiX1kCixRv7Nw2Id/iaj"},
+    {"raw": "0:b113a994b5024a16719f69139328eb759596c38a25f59028b146fecdc3621dfe", "network": "testnet", "bounceable": true, "url": "kQCxE6mUtQJKFnGfaROTKOt1lZbDiiX1kCixRv7Nw2Id_ntm", "std": "kQCxE6mUtQJKFnGfaROTKOt1lZbDiiX1kCixRv7Nw2Id/ntm"},
+    {"raw": "-1:3333333333333333333333333333333333333333333333333333333333333333", "network": "mainnet", "bounceable": false, "url": "Uf8zMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMxYA", "std": "Uf8zMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMxYA"},
+    {"raw": "-1:3333333333333333333333333333333333333333333333333333333333333333", "network": "mainnet", "bounceable": true, "url": "Ef8zMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzM0vF", "std": "Ef8zMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzM0vF"},
+    {"raw": "-1:3333333333333333333333333333333333333333333333333333333333333333", "network": "testnet", "bounceable": false, "url": "0f8zMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzM62K", "std": "0f8zMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzM62K"},
+    {"raw": "-1:3333333333333333333333333333333333333333333333333333333333333333", "network": "testnet", "bounceable": true, "url": "kf8zMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzM_BP", "std": "kf8zMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzM/BP"},
+    {"raw": "0:fbf9bfbfbefbefbfbefbefbfbefbefbfbefbefbfbefbefbfbefbefbfbefbefbf", "network": "mainnet", "bounceable": false, "url": "UQD7-b-_vvvvv77777-----_vvvvv77777-----_vvvvv86I", "std": "UQD7+b+/vvvvv77777+++++/vvvvv77777+++++/vvvvv86I"},
+    {"raw": "0:fbf9bfbfbefbefbfbefbefbfbefbefbfbefbefbfbefbefbfbefbefbfbefbefbf", "network": "testnet", "bounceable": true, "url": "kQD7-b-_vvvvv77777-----_vvvvv77777-----_vvvvvyjH", "std": "kQD7+b+/vvvvv77777+++++/vvvvv77777+++++/vvvvvyjH"}
+  ],
+  "wallets": []
+}
