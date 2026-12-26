@@ -16,6 +16,7 @@ Each module is its own Go module with a separate `go.mod` and version tag.
 | [tron](tron/) | Tron address: Base58Check, 21-byte and hex forms, public-key derivation. | `github.com/vilna-io/cryptostd/tron` |
 | [bitcoin](bitcoin/) | Bitcoin address: P2PKH, P2SH, P2WPKH, P2TR on mainnet and testnet; payload, scriptPubKey, public-key derivation. | `github.com/vilna-io/cryptostd/bitcoin` |
 | [solana](solana/) | Solana address: 32-byte key in Base58, hex and byte forms. | `github.com/vilna-io/cryptostd/solana` |
+| [ton](ton/) | TON address: user-friendly and raw forms on mainnet and testnet, wallet contract address from an Ed25519 public key. No dependencies. | `github.com/vilna-io/cryptostd/ton` |
 | [bip](bip/) | BIP32/44/49/84/86 derivation paths and address derivation from xpub for Bitcoin, Ethereum and Tron. | `github.com/vilna-io/cryptostd/bip` |
 
 The modules do not import each other.

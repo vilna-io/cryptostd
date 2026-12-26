@@ -6,7 +6,7 @@ on:
         description: Module directory
         type: choice
         required: true
-        options: ['bip', 'bitcoin', 'caip', 'evm', 'solana', 'tron']
+        options: ['bip', 'bitcoin', 'caip', 'evm', 'solana', 'ton', 'tron']
       version:
         description: Candidate Go version (vMAJOR.MINOR.PATCH)
         type: string

@@ -35,6 +35,7 @@ updates:
       - /caip
       - /evm
       - /solana
+      - /ton
       - /tron
     schedule:
       interval: weekly
